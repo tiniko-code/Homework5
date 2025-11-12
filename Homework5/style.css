@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.background {
+  background-color: #ecf2ff;
+  width: 1440px;
+  height: 1080px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  width: 736px;
+  height: 512px;
+  background-color: #ffffff;
+  border-radius: 32px;
+  display: flex;
+}
+
+.blue {
+  width: 368px;
+  height: 512px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #6943ff;
+  border-radius: 32px;
+  align-content: center;
+}
+
+.square {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  border-radius: 360px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 35px;
+  margin-bottom: 28px;
+  align-content: center;
+}
+
+.summary {
+  width: 368px;
+  height: 512px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.box2 {
+  background-color: #ff555509;
+
+  width: 288px;
+  height: 56px;
+  margin-bottom: 16px;
+  margin-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.box3 {
+  background-color: #ffb01e09;
+  width: 288px;
+  height: 56px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.box4 {
+  background-color: #00bb8f09;
+  width: 288px;
+  height: 56px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.box5 {
+  background-color: #1125d609;
+  width: 288px;
+  height: 56px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.box6 {
+  background-color: #303b59;
+  width: 288px;
+  height: 56px;
+  border-radius: 128px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  display: flex;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  width: 125px;
+  height: 31px;
+}
+
+.text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 35px;
+  width: 125px;
+  height: 31px;
+}
+
+.context {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 260px;
+  height: 134px;
+}
